@@ -1,4 +1,4 @@
-## Vista General
+
 ### Autentificación
 
 | Prueba | Resultado Esperado          | Sistema Operativo |
@@ -8,7 +8,6 @@
 | Usuario no registrado     | Se muestran los campos: -Estadísticas diarias -Informe de Rentabilidad -Comparador de Fondos. | Windows 10 |
 | Seleccionar Cerrar Sesión     | Se debe cerrar sesión cuando el usuario lo requiera. | Windows 10 |
 
-## Vista General
 ### Factores de Ajuste
  
 | Prueba | Resultado Esperado          | Sistema Operativo |
@@ -18,7 +17,6 @@
 | Ingresar fecha     | Se selecciona la fecha. Botón "Resultados" se habilita. |Windows 10 |
 | Visualizar resultados de factores de ajuste    | Se muestran resultados de la tabla de acuerdo a búsqueda realizada. |Windows 10 |
 
-## Vista General
 ### Historial de Cambios
  
 | Prueba | Resultado Esperado          | Sistema Operativo |
@@ -28,7 +26,6 @@
 | Ingresar Administradora     | Se selecciona el tipo de administradora. Botón "Consultar" se habilita. |Windows 10 |
 | Visualizar consultas de historial de cambio    | Se muestran resultados de la tabla de acuerdo a búsqueda realizada. |Windows 10 |
 
-## Vista General
 ### Informe Mensual
  
 | Prueba | Resultado Esperado          | Sistema Operativo |
